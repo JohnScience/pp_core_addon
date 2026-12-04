@@ -1,0 +1,4 @@
+{
+  "name": "inventory_grid_border",
+  "above": ["counter"]
+}

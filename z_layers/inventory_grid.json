@@ -1,0 +1,4 @@
+{
+  "name": "inventory_grid",
+  "above": ["counter_items"]
+}

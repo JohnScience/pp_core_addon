@@ -1,0 +1,4 @@
+{
+  "name": "nightstand",
+  "above": ["inventory_grid_border"]
+}

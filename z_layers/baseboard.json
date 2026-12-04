@@ -1,0 +1,4 @@
+{
+  "name": "baseboard",
+  "above": ["wall_trim"]
+}

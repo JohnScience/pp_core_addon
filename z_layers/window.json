@@ -1,0 +1,4 @@
+{
+  "name": "window",
+  "above": ["inventory_grid"]
+}
