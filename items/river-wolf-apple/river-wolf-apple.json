@@ -1,0 +1,15 @@
+{
+    "name": "River Wolf Apple",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 3,
+        "height": 3
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 100,
+    "sprite": "items/river-wolf-apple/river-wolf-apple",
+    "chance_weight": 100
+}

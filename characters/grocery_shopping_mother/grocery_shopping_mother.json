@@ -1,0 +1,78 @@
+{
+    "name": "Grocery Shopping Mother",
+    "sprite": "characters/grocery_shopping_mother/grocery_shopping_mother",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 100
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "BuyInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "I am grocery shopping for my family today."
+                },
+                {
+                    "kind": "line",
+                    "text": "If you have food in stock, I will gladly buy it."
+                },
+                {
+                    "kind": "line",
+                    "text": "Fresh produce is exactly what I need."
+                }
+            ],
+            "tags": [
+                "produce"
+            ],
+            "buy_budget_range": [
+                150,
+                250
+            ]
+        },
+        "farewell": {
+            "lines": [
+                "Thank you, that helps my household a lot."
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}

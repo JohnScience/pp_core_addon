@@ -1,0 +1,15 @@
+{
+    "name": "Tomato",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 2,
+        "height": 2
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 17,
+    "sprite": "items/tomato/tomato",
+    "chance_weight": 1000
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Wisp",
+    "sprite": "characters/wisp/wisp",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 0
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "LinesAndModifiers",
+            "skippable": true,
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "Hello"
+                }
+            ]
+        },
+        "farewell": {
+            "lines": [
+                "Bye-e-e"
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}

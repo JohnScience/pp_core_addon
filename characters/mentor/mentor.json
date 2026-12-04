@@ -1,0 +1,286 @@
+{
+    "name": "Mentor",
+    "sprite": "characters/mentor/mentor",
+    "spawn_condition": {
+        "SpecificDay": {
+            "day": 1,
+            "queue_spawn_position": "Head"
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "Lines",
+            "skippable": false,
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "Ah, good. You're the new keeper."
+                },
+                {
+                    "kind": "line",
+                    "text": "I'll be your guide here."
+                },
+                {
+                    "kind": "line",
+                    "text": "Tomorrow is an important day for you as the new shopkeeper."
+                },
+                {
+                    "kind": "line",
+                    "text": "Get some rest so that you are ready for tomorrow."
+                },
+                {
+                    "kind": "line",
+                    "text": "Don't forget to close the shutters before going to bed."
+                },
+                {
+                    "kind": "line_and_modifiers",
+                    "text": "Good luck! Your success is my success!",
+                    "modifiers": [
+                        {
+                            "kind": "Quest",
+                            "quest": {
+                                "name": "The big day",
+                                "description": "Get ready for your first day as the shopkeeper.",
+                                "phases": [
+                                    {
+                                        "name": "End the day",
+                                        "requirements": [
+                                            {
+                                                "kind": "CloseShutters"
+                                            },
+                                            {
+                                                "kind": "EndDay"
+                                            }
+                                        ],
+                                        "on_complete": [
+                                            {
+                                                "kind": "PredetermineNextVisitor",
+                                                "character_name": "Mentor"
+                                            },
+                                            {
+                                                "kind": "CustomInteractionTriggered",
+                                                "interaction_name": "mentor_second_visit_morning"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "Open the shutters and ring the service bell to start the day",
+                                        "requirements": [
+                                            {
+                                                "kind": "OpenShutters"
+                                            },
+                                            {
+                                                "kind": "RingServiceBell"
+                                            }
+                                        ],
+                                        "on_complete": []
+                                    }
+                                ],
+                                "on_complete": []
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "triggered_interactions": [
+            {
+                "name": "mentor_second_visit_morning",
+                "kind": "LinesAndModifiers",
+                "skippable": false,
+                "lines": [
+                    {
+                        "kind": "line",
+                        "text": "Good morning, sleeping booty."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "I hope you got some good rest?"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "At first, your primary focus should be making some sweet-sweet money."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "At the end of each week, you'll have to pay rent to the landlord."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Each visitor can either sell or buy something from you, frequently both."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Oftentimes, the visitors will offer you a wholesale discount if you take all of their stock."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Buying low and selling high is one way to make a profit."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Later on, you can make money by doing other things, such as grooming cute pets..."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Or you may fancy doing some hardcore, big-brain alchemy."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "The choice is yours."
+                    },
+                    {
+                        "kind": "line_and_modifiers",
+                        "text": "I'll be back once you make some money.",
+                        "modifiers": [
+                            {
+                                "kind": "Quest",
+                                "quest": {
+                                    "name": "Buy low, sell high",
+                                    "description": "Make 100 coins in profit by buying low and selling high.",
+                                    "phases": [
+                                        {
+                                            "name": "Make money",
+                                            "requirements": [
+                                                {
+                                                    "kind": "MakeCoins",
+                                                    "amount": 100
+                                                }
+                                            ],
+                                            "on_complete": [
+                                                {
+                                                    "kind": "PredetermineNextVisitor",
+                                                    "character_name": "Mentor"
+                                                },
+                                                {
+                                                    "kind": "CustomInteractionTriggered",
+                                                    "interaction_name": "buy_low_sell_high_complete"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "name": "Talk to the Mentor",
+                                            "requirements": [
+                                                {
+                                                    "kind": "TalkToCharacter",
+                                                    "character_name": "Mentor"
+                                                }
+                                            ],
+                                            "on_complete": []
+                                        },
+                                        {
+                                            "name": "End the day",
+                                            "requirements": [
+                                                {
+                                                    "kind": "EndDay"
+                                                }
+                                            ],
+                                            "on_complete": []
+                                        }
+                                    ],
+                                    "on_complete": []
+                                }
+                            },
+                            {
+                                "kind": "PredetermineNextVisitor",
+                                "character_name": "Crop Farmer"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "buy_low_sell_high_complete",
+                "kind": "Lines",
+                "skippable": false,
+                "lines": [
+                    {
+                        "kind": "line",
+                        "text": "Hello there! I see you've made some sweet-sweet money!"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Well done! I hope you feel empowered and want to somehow express your gratitude to your mentor."
+                    },
+                    {
+                        "kind": "line",
+                        "text": "And what can be a better way to show it than with a small token of appreciation?"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "I know, you're thrilled!"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Thrilled about sharing your hard-earned profits with your master!"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Let's call it a \"franchise fee\"!"
+                    },
+                    {
+                        "kind": "line_and_modifiers",
+                        "text": "Yoink!",
+                        "modifiers": [
+                            {
+                                "kind": "DeductCoins",
+                                "amount": 100
+                            }
+                        ]
+                    },
+                    {
+                        "kind": "line",
+                        "text": "Sharing is caring!"
+                    },
+                    {
+                        "kind": "line",
+                        "text": "I'll be back to share some of my knowledge later."
+                    }
+                ]
+            }
+        ],
+        "farewell": {
+            "lines": [
+                "Goodbye"
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    48,
+                    -24
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}

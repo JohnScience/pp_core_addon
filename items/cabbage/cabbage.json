@@ -1,0 +1,15 @@
+{
+    "name": "Cabbage",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 3,
+        "height": 3
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 40,
+    "sprite": "items/cabbage/cabbage",
+    "chance_weight": 300
+}

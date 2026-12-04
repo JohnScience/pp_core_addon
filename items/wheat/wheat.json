@@ -1,0 +1,15 @@
+{
+    "name": "Wheat",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 1,
+        "height": 4
+    },
+    "default_orientation": "East",
+    "asset_orientation": "North",
+    "base_price": 10,
+    "sprite": "items/wheat/wheat",
+    "chance_weight": 1000
+}

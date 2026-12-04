@@ -1,0 +1,15 @@
+{
+    "name": "Potato",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 2,
+        "height": 2
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 15,
+    "sprite": "items/potato/potato",
+    "chance_weight": 1000
+}

@@ -1,0 +1,75 @@
+{
+    "name": "Crop Farmer",
+    "sprite": "characters/crop_farmer/crop_farmer",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 100
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "SaleInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "Fresh produce for sale!"
+                },
+                {
+                    "kind": "line",
+                    "text": "Can I interest you in some fresh produce?"
+                },
+                {
+                    "kind": "line",
+                    "text": "Here, straight from the patch!"
+                }
+            ],
+            "tags": [
+                "produce"
+            ],
+            "stock_budget": 200
+        },
+        "farewell": {
+            "lines": [
+                "It was a pleasure doing business with ya!"
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}
