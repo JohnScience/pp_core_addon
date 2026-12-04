@@ -1,0 +1,44 @@
+[
+  {
+    "id": "counter",
+    "sprite": "furniture/counter",
+    "position": [0, -67.5],
+    "size": [1040, 117],
+    "z_layer": "counter"
+  },
+  {
+    "id": "criminal_watchlist",
+    "sprite": "furniture/criminal_watchlist",
+    "position": [557, 118],
+    "size": [92, 91.2],
+    "z_layer": "window_overlay_detail",
+    "tooltip": { "title": "Criminal Watchlist", "text": "The list of criminals wanted by the royal guard. If you see one of them, call the royal guards and claim the reward." }
+  },
+  {
+    "id": "secret_hole",
+    "sprite": "furniture/secret_hole",
+    "position": [400, 182],
+    "size": [64, 64],
+    "z_layer": "window_detail",
+    "tooltip": { "title": "Secret Hole", "text": "A hidden hole behind the poster. When covered by the poster, it can safely hide small objects from the eyes of Royal Guards." },
+    "behavior": "secret_hole"
+  },
+  {
+    "id": "patriotic_propaganda_poster",
+    "sprite": "furniture/patriotic_propaganda_poster",
+    "position": [400, 182],
+    "size": [210, 240],
+    "z_layer": "window_overlay",
+    "tooltip": { "title": "Patriotic Propaganda Poster", "text": "A poster promoting the true patriotism. Its presence safeguards you from the overreach of the royal guard inspectors." },
+    "behavior": "poster"
+  },
+  {
+    "id": "service_bell",
+    "sprite": "furniture/service_bell",
+    "position": [310, 338],
+    "size": [52, 106],
+    "z_layer": "window_top",
+    "tooltip": { "title": "Service Bell", "text": "Ring the bell to invite the next person in line to enter your shop." },
+    "behavior": "service_bell"
+  }
+]
