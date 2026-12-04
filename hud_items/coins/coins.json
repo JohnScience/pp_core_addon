@@ -1,0 +1,6 @@
+{
+  "name": "Coins",
+  "description": "The stockpile of coin you have earned from the shop's steady customers.",
+  "sprite": "hud_items/coins/coins",
+  "value_source": "coins"
+}

@@ -1,0 +1,11 @@
+{
+  "format_version": "0.0.1",
+  "position": [342, 12],
+  "direction": "row",
+  "gap": 8,
+  "elements": [
+    { "item": "people_in_line" },
+    { "item": "coins" },
+    { "item": "active_quests" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Active quests",
+  "description": "The number of currently active quest objectives.",
+  "sprite": "hud_items/active_quests/active_quests",
+  "value_source": "active_quests",
+  "action": "open_quests"
+}

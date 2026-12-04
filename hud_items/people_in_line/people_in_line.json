@@ -1,0 +1,6 @@
+{
+  "name": "People in line",
+  "description": "A crowd of citizens waiting for the next chance to do business with you.",
+  "sprite": "hud_items/people_in_line/people_in_line",
+  "value_source": "people_in_line"
+}
