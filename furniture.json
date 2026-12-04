@@ -40,5 +40,20 @@
     "z_layer": "window_top",
     "tooltip": { "title": "Service Bell", "text": "Ring the bell to invite the next person in line to enter your shop." },
     "behavior": "service_bell"
+  },
+  {
+    "id": "calendar",
+    "sprite": "furniture/calendar",
+    "position": [557, 224],
+    "size": [80, 86],
+    "z_layer": "window_overlay_detail",
+    "tooltip": { "title": "Calendar", "text": "Handy for keeping track of time." },
+    "text": {
+      "template": "Day\n{day}",
+      "offset": [0, 10],
+      "font_size": 16,
+      "color": "#282828",
+      "z_layer": "window_overlay_decor"
+    }
   }
 ]
