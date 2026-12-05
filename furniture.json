@@ -7,6 +7,23 @@
     "z_layer": "counter"
   },
   {
+    "id": "key_rack",
+    "sprite": "furniture/key_rack/key_rack",
+    "position": [605, 327],
+    "size": [46, 46],
+    "z_layer": "hud",
+    "tooltip": { "title": "Key Rack", "text": "The keys to what you control. Opens settings." },
+    "behavior": "settings"
+  },
+  {
+    "id": "trash_bucket",
+    "sprite": "furniture/trash_bucket/trash_bucket",
+    "position": [-500, -219],
+    "size": [128, 128],
+    "z_layer": "trash_bucket",
+    "tooltip": { "title": "Trash Bucket", "text": "Throw away the trash you don't need. The bucket is cleared out every night." }
+  },
+  {
     "id": "criminal_watchlist",
     "sprite": "furniture/criminal_watchlist",
     "position": [557, 118],
