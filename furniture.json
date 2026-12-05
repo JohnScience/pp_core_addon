@@ -45,6 +45,28 @@
     }
   },
   {
+    "id": "bed",
+    "sprite": "furniture/bed/bed",
+    "position": [600, -251],
+    "size": [704, 352],
+    "z_layer": "bed_front",
+    "tooltip": { "title": "Bed", "text": "A minimalist bed with a pillow, a mattress, and a blanket. You can rest here at the end of a workday in a cozy and comfortable setting." },
+    "behavior": "advance_day",
+    "hit_area": {
+      "size": [285, 214],
+      "offset": [0, 24.2],
+      "z_layer": "bed_detail"
+    },
+    "rectangles": [
+      {
+        "size": [304, 24],
+        "offset": [0, -56],
+        "color": "#140D0875",
+        "z_layer": "bed"
+      }
+    ]
+  },
+  {
     "id": "criminal_watchlist",
     "sprite": "furniture/criminal_watchlist",
     "position": [557, 118],
