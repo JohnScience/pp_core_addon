@@ -1,0 +1,9 @@
+{
+  "sprite": "furniture/service_bell/service_bell",
+  "z_layer": "window_top",
+  "tooltip": {
+    "title": "Service Bell",
+    "text": "Ring the bell to invite the next person in line to enter your shop."
+  },
+  "behavior": "service_bell"
+}

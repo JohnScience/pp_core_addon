@@ -1,0 +1,9 @@
+{
+  "sprite": "furniture/patriotic_propaganda_poster/patriotic_propaganda_poster",
+  "z_layer": "window_overlay",
+  "tooltip": {
+    "title": "Patriotic Propaganda Poster",
+    "text": "A poster promoting the true patriotism. Its presence safeguards you from the overreach of the royal guard inspectors."
+  },
+  "behavior": "poster"
+}

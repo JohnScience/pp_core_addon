@@ -1,0 +1,8 @@
+{
+  "sprite": "furniture/inventory_ledger/inventory_ledger",
+  "z_layer": "counter_items",
+  "tooltip": {
+    "title": "Inventory Ledger",
+    "text": "A ledger for keeping track of goods stored in the shop."
+  }
+}

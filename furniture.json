@@ -1,7 +1,5 @@
-[
-  {
-    "id": "counter",
-    "sprite": "furniture/counter",
+{
+  "counter": {
     "position": [
       0,
       -67.5
@@ -9,12 +7,9 @@
     "size": [
       1040,
       117
-    ],
-    "z_layer": "counter"
+    ]
   },
-  {
-    "id": "key_rack",
-    "sprite": "furniture/key_rack/key_rack",
+  "key_rack": {
     "position": [
       605,
       327
@@ -22,17 +17,9 @@
     "size": [
       46,
       46
-    ],
-    "z_layer": "hud",
-    "tooltip": {
-      "title": "Key Rack",
-      "text": "The keys to what you control. Opens settings."
-    },
-    "behavior": "settings"
+    ]
   },
-  {
-    "id": "trash_bucket",
-    "sprite": "furniture/trash_bucket/trash_bucket",
+  "trash_bucket": {
     "position": [
       -500,
       -219
@@ -40,16 +27,9 @@
     "size": [
       128,
       128
-    ],
-    "z_layer": "trash_bucket",
-    "tooltip": {
-      "title": "Trash Bucket",
-      "text": "Throw away the trash you don't need. The bucket is cleared out every night."
-    }
+    ]
   },
-  {
-    "id": "display_case",
-    "sprite": "furniture/display_case/display_case",
+  "display_case": {
     "position": [
       -448,
       156
@@ -57,47 +37,9 @@
     "size": [
       252,
       286
-    ],
-    "z_layer": "showcase",
-    "tooltip": {
-      "title": "Display Case",
-      "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect."
-    },
-    "behavior": "display_case",
-    "display_case": {
-      "columns": 6,
-      "rows_per_shelf": 2,
-      "cell_size": 24,
-      "cell_gap": 4,
-      "grid_anchor_offset": [
-        -56,
-        4
-      ],
-      "shelves": [
-        {
-          "center_offset": [
-            0,
-            74
-          ]
-        },
-        {
-          "center_offset": [
-            0,
-            2
-          ]
-        },
-        {
-          "center_offset": [
-            0,
-            -70
-          ]
-        }
-      ]
-    }
+    ]
   },
-  {
-    "id": "bed",
-    "sprite": "furniture/bed/bed",
+  "bed": {
     "position": [
       600,
       -251
@@ -105,42 +47,9 @@
     "size": [
       704,
       352
-    ],
-    "z_layer": "bed_front",
-    "tooltip": {
-      "title": "Bed",
-      "text": "A minimalist bed with a pillow, a mattress, and a blanket. You can rest here at the end of a workday in a cozy and comfortable setting."
-    },
-    "behavior": "advance_day",
-    "hit_area": {
-      "size": [
-        285,
-        214
-      ],
-      "offset": [
-        0,
-        24.2
-      ],
-      "z_layer": "bed_detail"
-    },
-    "rectangles": [
-      {
-        "size": [
-          304,
-          24
-        ],
-        "offset": [
-          0,
-          -56
-        ],
-        "color": "#140D0875",
-        "z_layer": "bed"
-      }
     ]
   },
-  {
-    "id": "nightstand",
-    "sprite": "furniture/nightstand/nightstand",
+  "nightstand": {
     "position": [
       460,
       -203
@@ -148,30 +57,9 @@
     "size": [
       330,
       238
-    ],
-    "z_layer": "nightstand_front",
-    "tooltip": {
-      "title": "Cabinet",
-      "text": "A compact cabinet with a top drawer and lower door for everyday storage."
-    },
-    "rectangles": [
-      {
-        "size": [
-          168,
-          18
-        ],
-        "offset": [
-          0,
-          -49
-        ],
-        "color": "#140D086B",
-        "z_layer": "nightstand"
-      }
     ]
   },
-  {
-    "id": "inventory_ledger",
-    "sprite": "furniture/inventory_ledger/inventory_ledger",
+  "inventory_ledger": {
     "position": [
       485,
       7
@@ -179,16 +67,9 @@
     "size": [
       93,
       68
-    ],
-    "z_layer": "counter_items",
-    "tooltip": {
-      "title": "Inventory Ledger",
-      "text": "A ledger for keeping track of goods stored in the shop."
-    }
+    ]
   },
-  {
-    "id": "criminal_watchlist",
-    "sprite": "furniture/criminal_watchlist",
+  "criminal_watchlist": {
     "position": [
       557,
       118
@@ -196,16 +77,9 @@
     "size": [
       92,
       91.2
-    ],
-    "z_layer": "window_overlay_detail",
-    "tooltip": {
-      "title": "Criminal Watchlist",
-      "text": "The list of criminals wanted by the royal guard. If you see one of them, call the royal guards and claim the reward."
-    }
+    ]
   },
-  {
-    "id": "secret_hole",
-    "sprite": "furniture/secret_hole",
+  "secret_hole": {
     "position": [
       400,
       182
@@ -213,17 +87,9 @@
     "size": [
       64,
       64
-    ],
-    "z_layer": "window_detail",
-    "tooltip": {
-      "title": "Secret Hole",
-      "text": "A hidden hole behind the poster. When covered by the poster, it can safely hide small objects from the eyes of Royal Guards."
-    },
-    "behavior": "secret_hole"
+    ]
   },
-  {
-    "id": "patriotic_propaganda_poster",
-    "sprite": "furniture/patriotic_propaganda_poster",
+  "patriotic_propaganda_poster": {
     "position": [
       400,
       182
@@ -231,17 +97,9 @@
     "size": [
       210,
       240
-    ],
-    "z_layer": "window_overlay",
-    "tooltip": {
-      "title": "Patriotic Propaganda Poster",
-      "text": "A poster promoting the true patriotism. Its presence safeguards you from the overreach of the royal guard inspectors."
-    },
-    "behavior": "poster"
+    ]
   },
-  {
-    "id": "service_bell",
-    "sprite": "furniture/service_bell",
+  "service_bell": {
     "position": [
       310,
       338
@@ -249,17 +107,9 @@
     "size": [
       52,
       106
-    ],
-    "z_layer": "window_top",
-    "tooltip": {
-      "title": "Service Bell",
-      "text": "Ring the bell to invite the next person in line to enter your shop."
-    },
-    "behavior": "service_bell"
+    ]
   },
-  {
-    "id": "calendar",
-    "sprite": "furniture/calendar",
+  "calendar": {
     "position": [
       557,
       224
@@ -267,21 +117,6 @@
     "size": [
       80,
       86
-    ],
-    "z_layer": "window_overlay_detail",
-    "tooltip": {
-      "title": "Calendar",
-      "text": "Handy for keeping track of time."
-    },
-    "text": {
-      "template": "Day\n{day}",
-      "offset": [
-        0,
-        10
-      ],
-      "font_size": 16,
-      "color": "#282828",
-      "z_layer": "window_overlay_decor"
-    }
+    ]
   }
-]
+}

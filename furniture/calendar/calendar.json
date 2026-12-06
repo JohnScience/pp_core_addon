@@ -1,0 +1,18 @@
+{
+  "sprite": "furniture/calendar/calendar",
+  "z_layer": "window_overlay_detail",
+  "tooltip": {
+    "title": "Calendar",
+    "text": "Handy for keeping track of time."
+  },
+  "text": {
+    "template": "Day\n{day}",
+    "offset": [
+      0,
+      10
+    ],
+    "font_size": 16,
+    "color": "#282828",
+    "z_layer": "window_overlay_decor"
+  }
+}

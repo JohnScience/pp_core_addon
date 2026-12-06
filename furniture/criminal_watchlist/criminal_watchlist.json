@@ -1,0 +1,8 @@
+{
+  "sprite": "furniture/criminal_watchlist/criminal_watchlist",
+  "z_layer": "window_overlay_detail",
+  "tooltip": {
+    "title": "Criminal Watchlist",
+    "text": "The list of criminals wanted by the royal guard. If you see one of them, call the royal guards and claim the reward."
+  }
+}

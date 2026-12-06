@@ -1,0 +1,22 @@
+{
+  "sprite": "furniture/nightstand/nightstand",
+  "z_layer": "nightstand_front",
+  "tooltip": {
+    "title": "Cabinet",
+    "text": "A compact cabinet with a top drawer and lower door for everyday storage."
+  },
+  "rectangles": [
+    {
+      "size": [
+        168,
+        18
+      ],
+      "offset": [
+        0,
+        -49
+      ],
+      "color": "#140D086B",
+      "z_layer": "nightstand"
+    }
+  ]
+}

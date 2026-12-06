@@ -1,0 +1,39 @@
+{
+  "sprite": "furniture/display_case/display_case",
+  "z_layer": "showcase",
+  "tooltip": {
+    "title": "Display Case",
+    "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect."
+  },
+  "behavior": "display_case",
+  "display_case": {
+    "columns": 6,
+    "rows_per_shelf": 2,
+    "cell_size": 24,
+    "cell_gap": 4,
+    "grid_anchor_offset": [
+      -56,
+      4
+    ],
+    "shelves": [
+      {
+        "center_offset": [
+          0,
+          74
+        ]
+      },
+      {
+        "center_offset": [
+          0,
+          2
+        ]
+      },
+      {
+        "center_offset": [
+          0,
+          -70
+        ]
+      }
+    ]
+  }
+}
