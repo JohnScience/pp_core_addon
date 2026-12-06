@@ -10,10 +10,12 @@
       ],
       "title": "Inventory Ledger",
       "text": "A ledger for keeping track of goods stored in the shop.",
-      "target": {
-        "type": "furniture",
-        "id": "inventory_ledger"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "inventory_ledger"
+        }
+      ]
     },
     {
       "id": "calendar",
@@ -24,10 +26,12 @@
       ],
       "title": "Calendar",
       "text": "Handy for keeping track of time.",
-      "target": {
-        "type": "furniture",
-        "id": "calendar"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "calendar"
+        }
+      ]
     },
     {
       "id": "key_rack",
@@ -38,10 +42,12 @@
       ],
       "title": "Key Rack",
       "text": "The keys to what you control. Opens settings.",
-      "target": {
-        "type": "furniture",
-        "id": "key_rack"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "key_rack"
+        }
+      ]
     },
     {
       "id": "service_bell",
@@ -52,10 +58,27 @@
       ],
       "title": "Service Bell",
       "text": "Ring the bell to invite the next person in line to enter your shop.",
-      "target": {
-        "type": "furniture",
-        "id": "service_bell"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "service_bell"
+        }
+      ]
+    },
+    {
+      "id": "window_shutters",
+      "kind": "basic",
+      "position": [
+        585,
+        187
+      ],
+      "title": "Window Shutters",
+      "text": "Open or close the shutters to control the shopfront and whether customers may enter.",
+      "targets": [
+        {
+          "type": "window_shutters"
+        }
+      ]
     },
     {
       "id": "bed",
@@ -66,10 +89,12 @@
       ],
       "title": "Bed",
       "text": "A minimalist bed with a pillow, a mattress, and a blanket. You can rest here at the end of a workday in a cozy and comfortable setting.",
-      "target": {
-        "type": "furniture",
-        "id": "bed"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "bed"
+        }
+      ]
     },
     {
       "id": "counter",
@@ -80,10 +105,12 @@
       ],
       "title": "Counter",
       "text": "The shop counter separates your workspace from customers and supports the day's trading.",
-      "target": {
-        "type": "furniture",
-        "id": "counter"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "counter"
+        }
+      ]
     },
     {
       "id": "trash_bucket",
@@ -94,10 +121,12 @@
       ],
       "title": "Trash Bucket",
       "text": "Throw away the trash you don't need. The bucket is cleared out every night.",
-      "target": {
-        "type": "furniture",
-        "id": "trash_bucket"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "trash_bucket"
+        }
+      ]
     },
     {
       "id": "display_case",
@@ -108,10 +137,12 @@
       ],
       "title": "Display Case",
       "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect.",
-      "target": {
-        "type": "furniture",
-        "id": "display_case"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "display_case"
+        }
+      ]
     },
     {
       "id": "nightstand",
@@ -122,10 +153,12 @@
       ],
       "title": "Cabinet",
       "text": "A compact cabinet with a top drawer and lower door for everyday storage.",
-      "target": {
-        "type": "furniture",
-        "id": "nightstand"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "nightstand"
+        }
+      ]
     },
     {
       "id": "criminal_watchlist",
@@ -136,10 +169,12 @@
       ],
       "title": "Criminal Watchlist",
       "text": "The list of criminals wanted by the royal guard. If you see one of them, call the royal guards and claim the reward.",
-      "target": {
-        "type": "furniture",
-        "id": "criminal_watchlist"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "criminal_watchlist"
+        }
+      ]
     },
     {
       "id": "patriotic_propaganda_poster",
@@ -150,10 +185,12 @@
       ],
       "title": "Patriotic Propaganda Poster",
       "text": "A poster promoting the true patriotism. Its presence safeguards you from the overreach of the royal guard inspectors.",
-      "target": {
-        "type": "furniture",
-        "id": "patriotic_propaganda_poster"
-      }
+      "targets": [
+        {
+          "type": "furniture",
+          "id": "patriotic_propaganda_poster"
+        }
+      ]
     }
   ]
 }
