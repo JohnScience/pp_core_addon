@@ -4,23 +4,23 @@
     {
       "id": "button_press",
       "path": "sounds/button_press/button_press",
-      "format": "mp3",
       "volume": 1.0,
-      "source_name": "dragon-studio-button-press-382713"
+      "source_name": "dragon-studio-button-press-382713",
+      "runtime_format": "wav"
     },
     {
       "id": "service_bell",
       "path": "sounds/service_bell/service_bell",
-      "format": "mp3",
       "volume": 1.0,
-      "source_name": "universfield-clear-bell-chime-487898"
+      "source_name": "universfield-clear-bell-chime-487898",
+      "runtime_format": "wav"
     },
     {
       "id": "coin_rattling",
       "path": "sounds/coin_rattling/coin_rattling",
-      "format": "mp3",
       "volume": 1.0,
-      "source_name": "universfield-coin-drop-229314"
+      "source_name": "universfield-coin-drop-229314",
+      "runtime_format": "wav"
     }
   ],
   "music": []
