@@ -4,5 +4,6 @@
   "tooltip": {
     "title": "Inventory Ledger",
     "text": "A ledger for keeping track of goods stored in the shop."
-  }
+  },
+  "behavior": "introductory_overlay"
 }

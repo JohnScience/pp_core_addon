@@ -17,6 +17,10 @@
     "size": [
       46,
       46
+    ],
+    "intro_tooltip_position": [
+      1000,
+      8
     ]
   },
   "trash_bucket": {
@@ -27,6 +31,10 @@
     "size": [
       128,
       128
+    ],
+    "intro_tooltip_position": [
+      8,
+      600
     ]
   },
   "display_case": {
@@ -37,6 +45,10 @@
     "size": [
       252,
       286
+    ],
+    "intro_tooltip_position": [
+      8,
+      190
     ]
   },
   "bed": {
@@ -47,6 +59,10 @@
     "size": [
       704,
       352
+    ],
+    "intro_tooltip_position": [
+      980,
+      610
     ]
   },
   "nightstand": {
@@ -57,6 +73,10 @@
     "size": [
       330,
       238
+    ],
+    "intro_tooltip_position": [
+      790,
+      500
     ]
   },
   "inventory_ledger": {
@@ -67,6 +87,10 @@
     "size": [
       93,
       68
+    ],
+    "intro_tooltip_position": [
+      860,
+      350
     ]
   },
   "criminal_watchlist": {
@@ -77,6 +101,10 @@
     "size": [
       92,
       91.2
+    ],
+    "intro_tooltip_position": [
+      1000,
+      250
     ]
   },
   "secret_hole": {
@@ -87,6 +115,10 @@
     "size": [
       64,
       64
+    ],
+    "intro_tooltip_position": [
+      690,
+      70
     ]
   },
   "patriotic_propaganda_poster": {
@@ -97,6 +129,10 @@
     "size": [
       210,
       240
+    ],
+    "intro_tooltip_position": [
+      760,
+      165
     ]
   },
   "service_bell": {
@@ -107,6 +143,10 @@
     "size": [
       52,
       106
+    ],
+    "intro_tooltip_position": [
+      690,
+      8
     ]
   },
   "calendar": {
@@ -117,6 +157,10 @@
     "size": [
       80,
       86
+    ],
+    "intro_tooltip_position": [
+      1000,
+      115
     ]
   }
 }
