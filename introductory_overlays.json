@@ -61,8 +61,8 @@
       "id": "bed",
       "kind": "basic",
       "position": [
-        980,
-        610
+        983,
+        572
       ],
       "title": "Bed",
       "text": "A minimalist bed with a pillow, a mattress, and a blanket. You can rest here at the end of a workday in a cozy and comfortable setting.",
@@ -75,8 +75,8 @@
       "id": "counter",
       "kind": "other",
       "position": [
-        500,
-        600
+        505,
+        532
       ],
       "title": "Counter",
       "text": "The shop counter separates your workspace from customers and supports the day's trading.",
@@ -89,8 +89,8 @@
       "id": "trash_bucket",
       "kind": "other",
       "position": [
-        8,
-        600
+        243,
+        463
       ],
       "title": "Trash Bucket",
       "text": "Throw away the trash you don't need. The bucket is cleared out every night.",
@@ -103,8 +103,8 @@
       "id": "display_case",
       "kind": "other",
       "position": [
-        8,
-        190
+        12,
+        331
       ],
       "title": "Display Case",
       "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect.",
