@@ -21,8 +21,8 @@
       "id": "calendar",
       "kind": "system",
       "position": [
-        1000,
-        115
+        950,
+        189
       ],
       "title": "Calendar",
       "text": "Handy for keeping track of time.",
@@ -98,10 +98,10 @@
     },
     {
       "id": "counter",
-      "kind": "other",
+      "kind": "inventory",
       "position": [
-        505,
-        532
+        810,
+        455
       ],
       "title": "Counter",
       "text": "The shop counter separates your workspace from customers and supports the day's trading.",
@@ -114,7 +114,7 @@
     },
     {
       "id": "trash_bucket",
-      "kind": "other",
+      "kind": "inventory",
       "position": [
         243,
         463
@@ -130,10 +130,10 @@
     },
     {
       "id": "display_case",
-      "kind": "other",
+      "kind": "inventory",
       "position": [
-        12,
-        331
+        430,
+        69
       ],
       "title": "Display Case",
       "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect.",
@@ -141,6 +141,25 @@
         {
           "type": "furniture",
           "id": "display_case"
+        }
+      ]
+    },
+    {
+      "id": "inventory_grid",
+      "kind": "inventory",
+      "position": [
+        365,
+        585
+      ],
+      "title": "Inventory Grid",
+      "text": "Store and arrange your goods here. Pick up items to move them or place them in the display case.",
+      "targets": [
+        {
+          "type": "world",
+          "position": [
+            0,
+            -210
+          ]
         }
       ]
     },
@@ -164,8 +183,8 @@
       "id": "criminal_watchlist",
       "kind": "other",
       "position": [
-        1000,
-        250
+        910,
+        318
       ],
       "title": "Criminal Watchlist",
       "text": "The list of criminals wanted by the royal guard. If you see one of them, call the royal guards and claim the reward.",
@@ -180,8 +199,8 @@
       "id": "patriotic_propaganda_poster",
       "kind": "other",
       "position": [
-        760,
-        165
+        747,
+        55
       ],
       "title": "Patriotic Propaganda Poster",
       "text": "A poster promoting the true patriotism. Its presence safeguards you from the overreach of the royal guard inspectors.",
