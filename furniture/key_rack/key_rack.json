@@ -1,6 +1,6 @@
 {
   "sprite": "furniture/key_rack/key_rack",
-  "z_layer": "hud",
+  "z_layer": "window_overlay_detail",
   "tooltip": {
     "title": "Key Rack",
     "text": "The keys to what you control. Opens settings."
