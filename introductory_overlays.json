@@ -210,6 +210,54 @@
           "id": "patriotic_propaganda_poster"
         }
       ]
+    },
+    {
+      "id": "hud_people_in_line",
+      "kind": "hud",
+      "position": [
+        11,
+        14
+      ],
+      "title": "People in Line",
+      "text": "How many citizens are waiting for the next chance to do business with you. Hover over it for details.",
+      "targets": [
+        {
+          "type": "hud_item",
+          "id": "people_in_line"
+        }
+      ]
+    },
+    {
+      "id": "hud_coins",
+      "kind": "hud",
+      "position": [
+        301,
+        196
+      ],
+      "title": "Coins",
+      "text": "The coins you have earned from the shop's customers.",
+      "targets": [
+        {
+          "type": "hud_item",
+          "id": "coins"
+        }
+      ]
+    },
+    {
+      "id": "hud_active_quests",
+      "kind": "hud",
+      "position": [
+        590,
+        90
+      ],
+      "title": "Active Quests",
+      "text": "The number of quests you are working on. Click it to open the quest window.",
+      "targets": [
+        {
+          "type": "hud_item",
+          "id": "active_quests"
+        }
+      ]
     }
   ]
 }
