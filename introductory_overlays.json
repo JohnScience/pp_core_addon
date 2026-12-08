@@ -1,5 +1,32 @@
 {
   "format_version": "0.0.1",
+  "categories": [
+    {
+      "id": "hud",
+      "title": "HUD",
+      "description": "On-screen counters that summarize your shop's state."
+    },
+    {
+      "id": "system",
+      "title": "System",
+      "description": "Tools for keeping track of the shop, time and stock."
+    },
+    {
+      "id": "basic",
+      "title": "Basic",
+      "description": "The essential items you use to run the shop day by day."
+    },
+    {
+      "id": "inventory",
+      "title": "Inventory",
+      "description": "Places where goods are stored, shown and sold."
+    },
+    {
+      "id": "other",
+      "title": "Other",
+      "description": "Curiosities around the shop that may affect your business."
+    }
+  ],
   "entries": [
     {
       "id": "inventory_ledger",
