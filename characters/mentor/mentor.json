@@ -36,7 +36,23 @@
                 },
                 {
                     "kind": "line",
-                    "text": "Get some rest so that you are ready for tomorrow."
+                    "text": "Do you see that book on the counter?"
+                },
+                {
+                    "kind": "line",
+                    "text": "This is an Inventory Ledger."
+                },
+                {
+                    "kind": "line",
+                    "text": "You should definitely skim through its pages"
+                },
+                {
+                    "kind": "line",
+                    "text": "It will help you take stock of the items in the shop."
+                },
+                {
+                    "kind": "line",
+                    "text": "After that, get some rest so that you are ready for tomorrow."
                 },
                 {
                     "kind": "line",
@@ -52,6 +68,15 @@
                                 "name": "The big day",
                                 "description": "Get ready for your first day as the shopkeeper.",
                                 "phases": [
+                                    {
+                                        "name": "Take stock of the items",
+                                        "requirements": [
+                                            {
+                                                "kind": "OpenInventoryLedger"
+                                            }
+                                        ],
+                                        "on_complete": []
+                                    },
                                     {
                                         "name": "End the day",
                                         "requirements": [
