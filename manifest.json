@@ -1,5 +1,6 @@
 {
     "addon": "core",
-    "name": "Perhaps Purloined Core",
-    "format_version": "0.0.1"
+    "display_name": "Perhaps Purloined Core",
+    "format_version": "0.0.2",
+    "version": "0.1.0"
 }
