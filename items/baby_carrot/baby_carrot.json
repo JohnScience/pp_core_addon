@@ -11,6 +11,6 @@
     "default_orientation": "North",
     "asset_orientation": "North",
     "base_price": 8,
-    "sprite": "items/baby-carrot/baby-carrot",
+    "sprite": "items/baby_carrot/baby_carrot",
     "chance_weight": 200
 }

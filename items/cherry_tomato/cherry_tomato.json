@@ -1,0 +1,16 @@
+{
+    "id": "core:cherry_tomato",
+    "name": "Cherry Tomato",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 1,
+        "height": 1
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 6,
+    "sprite": "items/cherry_tomato/cherry_tomato",
+    "chance_weight": 200
+}

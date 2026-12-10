@@ -11,6 +11,6 @@
     "default_orientation": "North",
     "asset_orientation": "North",
     "base_price": 100,
-    "sprite": "items/river-wolf-apple/river-wolf-apple",
+    "sprite": "items/river_wolf_apple/river_wolf_apple",
     "chance_weight": 100
 }

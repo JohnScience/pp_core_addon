@@ -1,0 +1,16 @@
+{
+    "id": "core:stemless_redcurrant",
+    "name": "Stemless Redcurrant",
+    "tags": [
+        "produce"
+    ],
+    "shape": {
+        "width": 1,
+        "height": 1
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 6,
+    "sprite": "items/stemless_redcurrant/stemless_redcurrant",
+    "chance_weight": 0
+}

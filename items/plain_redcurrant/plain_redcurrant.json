@@ -1,6 +1,6 @@
 {
-    "id": "core:cherry_tomato",
-    "name": "Cherry Tomato",
+    "id": "core:plain_redcurrant",
+    "name": "Plain Redcurrant",
     "tags": [
         "produce"
     ],
@@ -10,7 +10,7 @@
     },
     "default_orientation": "North",
     "asset_orientation": "North",
-    "base_price": 6,
-    "sprite": "items/cherry-tomato/cherry-tomato",
-    "chance_weight": 200
+    "base_price": 4,
+    "sprite": "items/plain_redcurrant/plain_redcurrant",
+    "chance_weight": 2500
 }

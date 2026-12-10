@@ -12,5 +12,5 @@
     "asset_orientation": "North",
     "base_price": 6,
     "sprite": "items/cherry/cherry",
-    "chance_weight": 5000
+    "chance_weight": 2500
 }
