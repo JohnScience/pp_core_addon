@@ -1,6 +1,7 @@
 {
   "sprite": "furniture/trash_bucket/trash_bucket",
   "z_layer": "trash_bucket",
+  "behavior": "trash_bucket",
   "tooltip": {
     "title": "Trash Bucket",
     "text": "Throw away the trash you don't need. The bucket is cleared out every night."
