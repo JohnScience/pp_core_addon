@@ -12,5 +12,14 @@
     "asset_orientation": "North",
     "base_price": 4,
     "sprite": "items/plain_redcurrant/plain_redcurrant",
-    "chance_weight": 2500
+    "chance_weight": 2500,
+    "source": {
+        "kind": "exclusive",
+        "artist": "Deshenator",
+        "socials": [
+            "https://t.me/sun_and_moon_8",
+            "https://dalink.to/rainbow_dash6",
+            "https://twitch.tv/deshik_heh"
+        ]
+    }
 }

@@ -12,5 +12,14 @@
     "asset_orientation": "North",
     "base_price": 6,
     "sprite": "items/stemless_redcurrant/stemless_redcurrant",
-    "chance_weight": 0
+    "chance_weight": 0,
+    "source": {
+        "kind": "exclusive",
+        "artist": "Deshenator",
+        "socials": [
+            "https://t.me/sun_and_moon_8",
+            "https://dalink.to/rainbow_dash6",
+            "https://twitch.tv/deshik_heh"
+        ]
+    }
 }
